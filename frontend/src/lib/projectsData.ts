@@ -530,4 +530,129 @@ export const localizedProjects: LocalizedProject[] = [
     isFeatured: false,
     order: 11,
   },
+  {
+    id: "12",
+    slug: "ecole-42-a-maze-ing",
+    category: "backend",
+    title: {
+      tr: "Ecole 42: A-Maze-ing — Labirent Üretici, Çözücü & Python Paketi",
+      en: "Ecole 42: A-Maze-ing — Maze Generator, Solver & Reusable Package",
+    },
+    shortDescription: {
+      tr: "Ecole 42 İstanbul kapsamında 120/100 puanla tamamlanan; özel `mazegen` .whl paketi, en kısa yol çözücüsü ve interaktif ASCII terminal arayüzü içeren modüler labirent motoru.",
+      en: "Completed at Ecole 42 Istanbul with a 120/100 score: modular maze generator & shortest-path solver packaged as a typed `mazegen` wheel with an interactive ASCII TUI.",
+    },
+    problemStatement: {
+      tr: "Konfigürasyon dosyasından okunan boyut ve seed parametreleriyle döngüsel olmayan (perfect) veya özelleştirilmiş labirentler üretmek, en kısa yolu çözmek ve çekirdek motoru PEP 561 tip destekli yeniden kullanılabilir bir `.whl` paketi olarak ayırmak gerekiyordu.",
+      en: "Generating reproducible mazes from external config files, solving optimal paths, and decoupling the core generator/solver into a reusable PEP 561 typed `.whl` Python package.",
+    },
+    solutionArchitecture: {
+      tr: "`mazegen` çekirdek paketi (`generator.py`, `solver.py`, `pattern.py`, `py.typed`) ve `app/` katmanı (`config_parser`, `renderer_ascii`, `output_writer`) temiz arayüzlerle ayrıştırıldı; `pyproject.toml` ve `Makefile` ile `.whl` dağıtımı ve animasyonlu terminal render desteği sağlandı.",
+      en: "Decoupled the `mazegen` library (`generator.py`, `solver.py`, `pattern.py`, `py.typed`) from the `app/` runner (`config_parser`, `renderer_ascii`, `output_writer`) with `pyproject.toml` wheel packaging and animated ASCII terminal rendering.",
+    },
+    techStack: [
+      "Python 3.14",
+      "Algorithms & BFS",
+      "pyproject.toml / Wheel",
+      "PEP 561 Typing",
+      "ASCII TUI",
+      "Makefile",
+    ],
+    metrics: {
+      score: "120 / 100 (Bonus)",
+      packaging: "mazegen-1.0.0.whl",
+      typing: "Strict mypy + py.typed",
+    },
+    githubUrl: "https://github.com/safaksenel/a-maze-ing",
+    liveUrl: "https://github.com/safaksenel/a-maze-ing",
+    thumbnailUrl: "/projects/ecole42-a-maze-ing.svg",
+    images: [
+      "/projects/ecole42-a-maze-ing.svg",
+    ],
+    isFeatured: true,
+    order: 12,
+  },
+  {
+    id: "13",
+    slug: "ecole-42-push-swap",
+    category: "backend",
+    title: {
+      tr: "Ecole 42: push_swap — C ile Adaptif Yığın Sıralama Motoru",
+      en: "Ecole 42: push_swap — Adaptive Stack Sorting Engine in C",
+    },
+    shortDescription: {
+      tr: "Kısıtlı yığın komut seti (`sa`, `pb`, `ra`, `rra` vb.) kullanarak giriş düzensizliğine göre Selection, Chunk veya Radix algoritmalarını dinamik seçen C sıralama motoru (100/100).",
+      en: "Memory-safe C sorting engine (100/100) that measures input disorder and adaptively selects Selection, Chunk, or Radix Sort under a restricted two-stack instruction set.",
+    },
+    problemStatement: {
+      tr: "Tam sayıları yalnızca iki yığın (Stack A & B) ve 11 atomik işlem komutuyla minimum hamle sayısında sıralamak; bellek sızıntısı olmadan büyük veri girişlerinde (100 ve 500 eleman) performans eşiğini yakalamak gerekiyordu.",
+      en: "Sorting arbitrary integer arrays using only two stacks and 11 atomic operations in minimum moves while guaranteeing zero memory leaks and tight complexity bounds at 100/500 elements.",
+    },
+    solutionArchitecture: {
+      tr: "Çift yönlü bağlı liste yığın yapısı, indeks sıkıştırma (coordinate compression) ve giriş bozukluk katsayısı (`disorder.c`) üzerine kurulu adaptif strateji (`sort_small`, `chunk_sort`, `radix_sort`) yazıldı; `Libft`, `ft_printf` ve bonus çoklu-FD `get_next_line` (125/100) ile C sistem temeli tamamlandı.",
+      en: "Built a doubly-linked stack engine with coordinate compression and an adaptive strategy selector driven by a custom disorder metric (`disorder.c`), complementing `Libft` (100), `ft_printf` (100), and multi-FD `get_next_line` (125).",
+    },
+    techStack: [
+      "C (ISO / 42 Norm)",
+      "Radix & Chunk Sort",
+      "Doubly-Linked Lists",
+      "POSIX / Makefile",
+      "Memory Management",
+    ],
+    metrics: {
+      score: "100 / 100",
+      gnlBonus: "GNL 125/100",
+      memoryLeaks: "0 Bytes Lost",
+    },
+    githubUrl: "https://github.com/safaksenel/push_swap",
+    liveUrl: "https://github.com/safaksenel/push_swap",
+    thumbnailUrl: "/projects/ecole42-push-swap.svg",
+    images: [
+      "/projects/ecole42-push-swap.svg",
+    ],
+    isFeatured: true,
+    order: 13,
+  },
+  {
+    id: "14",
+    slug: "ecole-42-python-modules",
+    category: "backend",
+    title: {
+      tr: "Ecole 42: Python Mühendislik Modülleri (00–09)",
+      en: "Ecole 42: Python Software Architecture Track (Modules 00–09)",
+    },
+    shortDescription: {
+      tr: "OOP, özel istisna hiyerarşileri, generator akışları, paketleme & döngüsel bağımlılıklar, ABC/Protocol tasarım desenleri ve Pydantic v2 doğrulamasını kapsayan 8 modüllü Python külliyatı.",
+      en: "Comprehensive 8-module Ecole 42 Python track covering OOP, custom exceptions, lazy generators, packaging & circular imports, ABC/Protocol design patterns, and Pydantic v2 validation.",
+    },
+    problemStatement: {
+      tr: "Standart kütüphane kısıtları altında katı tip güvenliği (`mypy`), PEP 8 (`flake8`) uyumu ve kurumsal yazılım tasarım desenlerini (`Abstract Factory`, `Capability`, `Strategy`, `Protocol`) sıfırdan inşa etmek hedeflendi.",
+      en: "Mastering strict static typing (`mypy`), PEP 8 (`flake8`), clean package encapsulation, and enterprise design patterns (`Abstract Factory`, `Capability`, `Strategy`, `Protocol`) under strict import constraints.",
+    },
+    solutionArchitecture: {
+      tr: "Modül 00–04 ile OOP, hata yönetimi, stream I/O ve jeneratörler; Modül 05 bis (The Codex) ile `venv`/`Poetry`/`.env` güvenliği ve import döngüleri; Modül 06 bis (Code Nexus) ile polimorfik pipeline'lar; Modül 09 (Cosmic Data) ile Pydantic v2 `@model_validator` modelleri geliştirildi.",
+      en: "Built Modules 00–04 (OOP, streams, generators), 05 bis (packaging, `.env` security, circular imports), 06 bis (`ABC` pipelines, `Protocol` exporters, Factory & Strategy patterns), and 09 (Pydantic v2 nested models & validators).",
+    },
+    techStack: [
+      "Python 3.14",
+      "Pydantic v2",
+      "ABC & Protocol",
+      "Design Patterns",
+      "mypy & flake8",
+      "Poetry / dotenv",
+    ],
+    metrics: {
+      modules: "8 Modül Tamamlandı",
+      avgScore: "99 / 100 Ortalama",
+      standards: "mypy + flake8",
+    },
+    githubUrl: "https://github.com/safaksenel/python-modules",
+    liveUrl: "https://github.com/safaksenel/python-modules",
+    thumbnailUrl: "/projects/ecole42-python-modules.svg",
+    images: [
+      "/projects/ecole42-python-modules.svg",
+    ],
+    isFeatured: false,
+    order: 14,
+  },
 ];

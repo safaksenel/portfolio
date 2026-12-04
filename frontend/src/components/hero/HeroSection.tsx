@@ -16,8 +16,8 @@ export default function HeroSection() {
   const { openEmailModal } = useEmailModal();
   const cvPath =
     lang === "tr"
-      ? "/cv/Ahmet_Safak_Senel_CV_TR_Web.pdf?v=20261016"
-      : "/cv/Ahmet_Safak_Senel_CV_EN_Web.pdf?v=20261016";
+      ? "/cv/Ahmet_Safak_Senel_CV_TR_Web.pdf?v=20261204"
+      : "/cv/Ahmet_Safak_Senel_CV_EN_Web.pdf?v=20261204";
 
   return (
     <section className="relative min-h-[90vh] pt-32 pb-16 px-4 sm:px-6 max-w-7xl mx-auto flex flex-col justify-center overflow-hidden">

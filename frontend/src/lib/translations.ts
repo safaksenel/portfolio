@@ -102,7 +102,7 @@ export const translations = {
         {
           year: "3 Ağustos 2026 – Günümüz",
           title: "Ecole 42 İstanbul: Yazılım Mühendisi (Ana Eğitim / Core Curriculum)",
-          desc: "Piscine başarıyla tamamlandıktan sonra 3 Ağustos 2026'da Ana Eğitime başlandı. Eşler arası (peer-to-peer) sistemde C ve Python dilleriyle ileri seviye algoritmalar, dinamik bellek yönetimi, veri yapıları ve sistem programlama uzmanlığı.",
+          desc: "Piscine başarısı sonrası 3 Ağustos 2026'da Ana Eğitime başlandı. Tamamlanan projeler: Libft (100), ft_printf (100), get_next_line (125, multi-FD), push_swap (100), Born2beroot (110), Exam Rank 02 (100), A-Maze-ing (120) ve Python Modules 00–09 (ABC/Protocol, Pydantic v2).",
         },
         {
           year: "Ocak 2026 – Ekim 2026",
@@ -289,7 +289,7 @@ export const translations = {
         {
           year: "Aug 3, 2026 – Present",
           title: "Ecole 42 Istanbul: Software Engineering (Core Curriculum)",
-          desc: "Admitted to the prestigious Common Core curriculum starting August 3, 2026 following Piscine success. Deep dive into algorithms, dynamic memory management, low-level architecture, and data structures in C and Python.",
+          desc: "Admitted to the Common Core curriculum starting August 3, 2026 following Piscine success. Completed milestones: Libft (100), ft_printf (100), get_next_line (125, multi-FD), push_swap (100), Born2beroot (110), Exam Rank 02 (100), A-Maze-ing (120), and Python Modules 00–09 (ABC/Protocol, Pydantic v2).",
         },
         {
           year: "Jan 2026 – Oct 2026",

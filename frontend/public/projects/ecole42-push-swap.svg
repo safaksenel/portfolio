@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#070810"/>
+  <defs>
+    <radialGradient id="g2" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#070810" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g2)"/>
+  <rect x="130" y="105" width="210" height="225" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <rect x="460" y="105" width="210" height="225" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="235" y="132" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="13" font-weight="700">STACK A (SORTED)</text>
+  <text x="565" y="132" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="13" font-weight="700">STACK B (AUX)</text>
+  <rect x="195" y="150" width="80" height="22" rx="5" fill="#10b981"/>
+  <rect x="180" y="182" width="110" height="22" rx="5" fill="#06b6d4"/>
+  <rect x="165" y="214" width="140" height="22" rx="5" fill="#3b82f6"/>
+  <rect x="150" y="246" width="170" height="22" rx="5" fill="#6366f1"/>
+  <rect x="138" y="278" width="194" height="22" rx="5" fill="#8b5cf6"/>
+  <rect x="520" y="246" width="90" height="22" rx="5" fill="#334155" stroke="#6366f1" stroke-dasharray="4 4"/>
+  <rect x="505" y="278" width="120" height="22" rx="5" fill="#334155" stroke="#06b6d4" stroke-dasharray="4 4"/>
+  <path d="M355 190 H445 M430 178 L445 190 L430 202" stroke="#22d3ee" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M445 245 H355 M370 233 L355 245 L370 257" stroke="#10b981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="176" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-size="12" font-weight="700">pb / rb</text>
+  <text x="400" y="275" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="12" font-weight="700">pa / ra</text>
+  <rect x="44" y="36" width="170" height="30" rx="8" fill="#0f172a" stroke="#6366f1" stroke-opacity="0.5"/>
+  <text x="129" y="56" text-anchor="middle" fill="#a5b4fc" font-family="monospace" font-size="13" font-weight="700">ECOLE 42 · C / 100</text>
+  <text x="400" y="388" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="24" font-weight="700">push_swap — Adaptive Stack Sorter</text>
+  <text x="400" y="414" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="13">Radix · Chunk · Disorder Metric · Zero Memory Leaks</text>
+</svg>
