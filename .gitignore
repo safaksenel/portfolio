@@ -65,6 +65,9 @@ scripts/*.png
 .DS_Store
 Thumbs.db
 
+# Local personal CVs (contain phone number)
+/safak cv/Ahmet_Safak_Senel_CV_*.pdf
+
 # Local Projects & Sub-repositories
 /projects/
 /mhrs-appointment-automation/
